@@ -4,7 +4,6 @@ let todoInput = document.getElementById('todo-input');
 
 let tasks = JSON.parse(localStorage.getItem('tasks')) || [];
 
-// Page load par existing tasks show karo
 tasks.forEach(task => createTaskElement(task));
 
 addButton.addEventListener('click', addTodo);
